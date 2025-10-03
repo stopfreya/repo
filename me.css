@@ -1,0 +1,50 @@
+body {
+ color: white;
+text-shadow: 2px 2px 4px #000000;
+font-size: 120%;
+background-image: url(gothambackground.jpg);
+background-size: cover
+}
+
+
+h1 { 
+text-align: center 
+}
+
+.block {
+  background-color: rgba(29, 36, 52);
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  color: #606691;
+}
+
+.stickycorner {
+  position: fixed;
+  bottom: 10px;
+  right: 10px; 
+  background-color: #f1b950;
+  padding: 5%;
+  z-index: 9999; 
+}
+
+.stickycentre { 
+position: sticky; 
+top: 20px; 
+background-color:#181719;
+padding: 2%;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 30px;
+}
+
+a{ 
+  color: white
+
+}
+
+a:visited {
+  color: #606691
+}
