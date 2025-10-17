@@ -11,6 +11,27 @@ h1 {
 text-align: center 
 }
 
+.img {
+  text-align: center;     
+}
+
+.img img {
+  display: inline-block;  
+  border: 5px solid rgba(29, 36, 52);
+}
+
+.flexbot {
+display: flex;
+width: 100%
+}
+
+.placering { 
+  width: 50%;
+  display: inline-block;
+  margin-right: 10px;
+  max-height: 500px;
+}
+
 .block {
   background-color: rgba(29, 36, 52);
   padding: 20px;
@@ -21,11 +42,11 @@ text-align: center
 
 .stickycorner {
   position: fixed;
-  bottom: 10px;
+  bottom: 25px;
   right: 10px; 
   background-color: #f1b950;
   padding: 5%;
-  z-index: 9999; 
+  z-index: 2; 
 }
 
 .stickycentre { 
@@ -41,10 +62,36 @@ ul {
 }
 
 a{ 
-  color: white
-
+color: white
 }
 
 a:visited {
-  color: #606691
+color: #606691
+}
+
+ .buttons{
+    display: inline-block;
+  padding: 10px 20px;
+  background-color: wheat;
+  color: black;
+  text-decoration: none;
+  border-radius: 100px;
+  font-weight: bold;
+}
+.buttons:hover {
+  transform: translateY(-5px);
+  background-color: white;
+}
+hr {
+    clear: both;
+    visibility: hidden;
+}
+.block1{
+  display: inline-block;
+  max-width: 43%;
+  background-color: rgba(29, 36, 52);
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  color: #606691;
 }
